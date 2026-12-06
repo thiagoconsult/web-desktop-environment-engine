@@ -1,0 +1,14 @@
+{
+    "name": "web-desktop-environment-engine",
+    "version": "0.1.0",
+    "type": "module",
+    "private": true,
+    "scripts": {
+        "typecheck": "tsc --noEmit",
+        "build": "tsc",
+        "dev": "tsc --watch"
+    },
+    "devDependencies": {
+        "typescript": "^7.0.2"
+    }
+}

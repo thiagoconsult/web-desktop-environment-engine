@@ -1,0 +1,582 @@
+.
+├── README.md
+├── ROADMAP.md
+├── bun.lock
+├── js
+├── node_modules
+│   ├── @typescript
+│   │   └── typescript-linux-arm64
+│   │       ├── LICENSE
+│   │       ├── NOTICE.txt
+│   │       ├── README.md
+│   │       ├── lib
+│   │       │   ├── lib.d.ts
+│   │       │   ├── lib.decorators.d.ts
+│   │       │   ├── lib.decorators.legacy.d.ts
+│   │       │   ├── lib.dom.asynciterable.d.ts
+│   │       │   ├── lib.dom.d.ts
+│   │       │   ├── lib.dom.iterable.d.ts
+│   │       │   ├── lib.es2015.collection.d.ts
+│   │       │   ├── lib.es2015.core.d.ts
+│   │       │   ├── lib.es2015.d.ts
+│   │       │   ├── lib.es2015.generator.d.ts
+│   │       │   ├── lib.es2015.iterable.d.ts
+│   │       │   ├── lib.es2015.promise.d.ts
+│   │       │   ├── lib.es2015.proxy.d.ts
+│   │       │   ├── lib.es2015.reflect.d.ts
+│   │       │   ├── lib.es2015.symbol.d.ts
+│   │       │   ├── lib.es2015.symbol.wellknown.d.ts
+│   │       │   ├── lib.es2016.array.include.d.ts
+│   │       │   ├── lib.es2016.d.ts
+│   │       │   ├── lib.es2016.full.d.ts
+│   │       │   ├── lib.es2016.intl.d.ts
+│   │       │   ├── lib.es2017.arraybuffer.d.ts
+│   │       │   ├── lib.es2017.d.ts
+│   │       │   ├── lib.es2017.date.d.ts
+│   │       │   ├── lib.es2017.full.d.ts
+│   │       │   ├── lib.es2017.intl.d.ts
+│   │       │   ├── lib.es2017.object.d.ts
+│   │       │   ├── lib.es2017.sharedmemory.d.ts
+│   │       │   ├── lib.es2017.string.d.ts
+│   │       │   ├── lib.es2017.typedarrays.d.ts
+│   │       │   ├── lib.es2018.asyncgenerator.d.ts
+│   │       │   ├── lib.es2018.asynciterable.d.ts
+│   │       │   ├── lib.es2018.d.ts
+│   │       │   ├── lib.es2018.full.d.ts
+│   │       │   ├── lib.es2018.intl.d.ts
+│   │       │   ├── lib.es2018.promise.d.ts
+│   │       │   ├── lib.es2018.regexp.d.ts
+│   │       │   ├── lib.es2019.array.d.ts
+│   │       │   ├── lib.es2019.d.ts
+│   │       │   ├── lib.es2019.full.d.ts
+│   │       │   ├── lib.es2019.intl.d.ts
+│   │       │   ├── lib.es2019.object.d.ts
+│   │       │   ├── lib.es2019.string.d.ts
+│   │       │   ├── lib.es2019.symbol.d.ts
+│   │       │   ├── lib.es2020.bigint.d.ts
+│   │       │   ├── lib.es2020.d.ts
+│   │       │   ├── lib.es2020.date.d.ts
+│   │       │   ├── lib.es2020.full.d.ts
+│   │       │   ├── lib.es2020.intl.d.ts
+│   │       │   ├── lib.es2020.number.d.ts
+│   │       │   ├── lib.es2020.promise.d.ts
+│   │       │   ├── lib.es2020.sharedmemory.d.ts
+│   │       │   ├── lib.es2020.string.d.ts
+│   │       │   ├── lib.es2020.symbol.wellknown.d.ts
+│   │       │   ├── lib.es2021.d.ts
+│   │       │   ├── lib.es2021.full.d.ts
+│   │       │   ├── lib.es2021.intl.d.ts
+│   │       │   ├── lib.es2021.promise.d.ts
+│   │       │   ├── lib.es2021.string.d.ts
+│   │       │   ├── lib.es2021.weakref.d.ts
+│   │       │   ├── lib.es2022.array.d.ts
+│   │       │   ├── lib.es2022.d.ts
+│   │       │   ├── lib.es2022.error.d.ts
+│   │       │   ├── lib.es2022.full.d.ts
+│   │       │   ├── lib.es2022.intl.d.ts
+│   │       │   ├── lib.es2022.object.d.ts
+│   │       │   ├── lib.es2022.regexp.d.ts
+│   │       │   ├── lib.es2022.string.d.ts
+│   │       │   ├── lib.es2023.array.d.ts
+│   │       │   ├── lib.es2023.collection.d.ts
+│   │       │   ├── lib.es2023.d.ts
+│   │       │   ├── lib.es2023.full.d.ts
+│   │       │   ├── lib.es2023.intl.d.ts
+│   │       │   ├── lib.es2024.arraybuffer.d.ts
+│   │       │   ├── lib.es2024.collection.d.ts
+│   │       │   ├── lib.es2024.d.ts
+│   │       │   ├── lib.es2024.full.d.ts
+│   │       │   ├── lib.es2024.object.d.ts
+│   │       │   ├── lib.es2024.promise.d.ts
+│   │       │   ├── lib.es2024.regexp.d.ts
+│   │       │   ├── lib.es2024.sharedmemory.d.ts
+│   │       │   ├── lib.es2024.string.d.ts
+│   │       │   ├── lib.es2025.collection.d.ts
+│   │       │   ├── lib.es2025.d.ts
+│   │       │   ├── lib.es2025.float16.d.ts
+│   │       │   ├── lib.es2025.full.d.ts
+│   │       │   ├── lib.es2025.intl.d.ts
+│   │       │   ├── lib.es2025.iterator.d.ts
+│   │       │   ├── lib.es2025.promise.d.ts
+│   │       │   ├── lib.es2025.regexp.d.ts
+│   │       │   ├── lib.es5.d.ts
+│   │       │   ├── lib.es6.d.ts
+│   │       │   ├── lib.esnext.array.d.ts
+│   │       │   ├── lib.esnext.collection.d.ts
+│   │       │   ├── lib.esnext.d.ts
+│   │       │   ├── lib.esnext.date.d.ts
+│   │       │   ├── lib.esnext.decorators.d.ts
+│   │       │   ├── lib.esnext.disposable.d.ts
+│   │       │   ├── lib.esnext.error.d.ts
+│   │       │   ├── lib.esnext.full.d.ts
+│   │       │   ├── lib.esnext.intl.d.ts
+│   │       │   ├── lib.esnext.sharedmemory.d.ts
+│   │       │   ├── lib.esnext.temporal.d.ts
+│   │       │   ├── lib.esnext.typedarrays.d.ts
+│   │       │   ├── lib.scripthost.d.ts
+│   │       │   ├── lib.webworker.asynciterable.d.ts
+│   │       │   ├── lib.webworker.d.ts
+│   │       │   ├── lib.webworker.importscripts.d.ts
+│   │       │   ├── lib.webworker.iterable.d.ts
+│   │       │   ├── tsc
+│   │       │   └── tsc.sig
+│   │       └── package.json
+│   └── typescript
+│       ├── LICENSE
+│       ├── NOTICE.txt
+│       ├── README.md
+│       ├── bin
+│       │   └── tsc
+│       ├── dist
+│       │   ├── api
+│       │   │   ├── async
+│       │   │   │   ├── api.d.ts
+│       │   │   │   ├── api.d.ts.map
+│       │   │   │   ├── api.js
+│       │   │   │   ├── api.js.map
+│       │   │   │   ├── client.d.ts
+│       │   │   │   ├── client.d.ts.map
+│       │   │   │   ├── client.js
+│       │   │   │   ├── client.js.map
+│       │   │   │   ├── types.d.ts
+│       │   │   │   ├── types.d.ts.map
+│       │   │   │   ├── types.js
+│       │   │   │   └── types.js.map
+│       │   │   ├── compilerOptions.d.ts
+│       │   │   ├── compilerOptions.d.ts.map
+│       │   │   ├── compilerOptions.js
+│       │   │   ├── compilerOptions.js.map
+│       │   │   ├── fs.d.ts
+│       │   │   ├── fs.d.ts.map
+│       │   │   ├── fs.js
+│       │   │   ├── fs.js.map
+│       │   │   ├── node
+│       │   │   │   ├── encoder.d.ts
+│       │   │   │   ├── encoder.d.ts.map
+│       │   │   │   ├── encoder.generated.d.ts
+│       │   │   │   ├── encoder.generated.d.ts.map
+│       │   │   │   ├── encoder.generated.js
+│       │   │   │   ├── encoder.generated.js.map
+│       │   │   │   ├── encoder.js
+│       │   │   │   ├── encoder.js.map
+│       │   │   │   ├── msgpack.d.ts
+│       │   │   │   ├── msgpack.d.ts.map
+│       │   │   │   ├── msgpack.js
+│       │   │   │   ├── msgpack.js.map
+│       │   │   │   ├── node.d.ts
+│       │   │   │   ├── node.d.ts.map
+│       │   │   │   ├── node.generated.d.ts
+│       │   │   │   ├── node.generated.d.ts.map
+│       │   │   │   ├── node.generated.js
+│       │   │   │   ├── node.generated.js.map
+│       │   │   │   ├── node.infrastructure.d.ts
+│       │   │   │   ├── node.infrastructure.d.ts.map
+│       │   │   │   ├── node.infrastructure.js
+│       │   │   │   ├── node.infrastructure.js.map
+│       │   │   │   ├── node.js
+│       │   │   │   ├── node.js.map
+│       │   │   │   ├── protocol.d.ts
+│       │   │   │   ├── protocol.d.ts.map
+│       │   │   │   ├── protocol.generated.d.ts
+│       │   │   │   ├── protocol.generated.d.ts.map
+│       │   │   │   ├── protocol.generated.js
+│       │   │   │   ├── protocol.generated.js.map
+│       │   │   │   ├── protocol.js
+│       │   │   │   ├── protocol.js.map
+│       │   │   │   ├── wtf8.d.ts
+│       │   │   │   ├── wtf8.d.ts.map
+│       │   │   │   ├── wtf8.js
+│       │   │   │   └── wtf8.js.map
+│       │   │   ├── options.d.ts
+│       │   │   ├── options.d.ts.map
+│       │   │   ├── options.js
+│       │   │   ├── options.js.map
+│       │   │   ├── path.d.ts
+│       │   │   ├── path.d.ts.map
+│       │   │   ├── path.js
+│       │   │   ├── path.js.map
+│       │   │   ├── proto.d.ts
+│       │   │   ├── proto.d.ts.map
+│       │   │   ├── proto.js
+│       │   │   ├── proto.js.map
+│       │   │   ├── sourceFileCache.d.ts
+│       │   │   ├── sourceFileCache.d.ts.map
+│       │   │   ├── sourceFileCache.js
+│       │   │   ├── sourceFileCache.js.map
+│       │   │   ├── sync
+│       │   │   │   ├── api.d.ts
+│       │   │   │   ├── api.d.ts.map
+│       │   │   │   ├── api.js
+│       │   │   │   ├── api.js.map
+│       │   │   │   ├── client.d.ts
+│       │   │   │   ├── client.d.ts.map
+│       │   │   │   ├── client.js
+│       │   │   │   ├── client.js.map
+│       │   │   │   ├── types.d.ts
+│       │   │   │   ├── types.d.ts.map
+│       │   │   │   ├── types.js
+│       │   │   │   └── types.js.map
+│       │   │   ├── syncChannel.d.ts
+│       │   │   ├── syncChannel.d.ts.map
+│       │   │   ├── syncChannel.js
+│       │   │   ├── syncChannel.js.map
+│       │   │   ├── timing.d.ts
+│       │   │   ├── timing.d.ts.map
+│       │   │   ├── timing.js
+│       │   │   └── timing.js.map
+│       │   ├── ast
+│       │   │   ├── ast.d.ts
+│       │   │   ├── ast.d.ts.map
+│       │   │   ├── ast.generated.d.ts
+│       │   │   ├── ast.generated.d.ts.map
+│       │   │   ├── ast.generated.js
+│       │   │   ├── ast.generated.js.map
+│       │   │   ├── ast.js
+│       │   │   ├── ast.js.map
+│       │   │   ├── astnav.d.ts
+│       │   │   ├── astnav.d.ts.map
+│       │   │   ├── astnav.js
+│       │   │   ├── astnav.js.map
+│       │   │   ├── clone.d.ts
+│       │   │   ├── clone.d.ts.map
+│       │   │   ├── clone.js
+│       │   │   ├── clone.js.map
+│       │   │   ├── factory.generated.d.ts
+│       │   │   ├── factory.generated.d.ts.map
+│       │   │   ├── factory.generated.js
+│       │   │   ├── factory.generated.js.map
+│       │   │   ├── index.d.ts
+│       │   │   ├── index.d.ts.map
+│       │   │   ├── index.js
+│       │   │   ├── index.js.map
+│       │   │   ├── is.d.ts
+│       │   │   ├── is.d.ts.map
+│       │   │   ├── is.generated.d.ts
+│       │   │   ├── is.generated.d.ts.map
+│       │   │   ├── is.generated.js
+│       │   │   ├── is.generated.js.map
+│       │   │   ├── is.js
+│       │   │   ├── is.js.map
+│       │   │   ├── jsdoc.d.ts
+│       │   │   ├── jsdoc.d.ts.map
+│       │   │   ├── jsdoc.js
+│       │   │   ├── jsdoc.js.map
+│       │   │   ├── scanner.d.ts
+│       │   │   ├── scanner.d.ts.map
+│       │   │   ├── scanner.js
+│       │   │   ├── scanner.js.map
+│       │   │   ├── utils.d.ts
+│       │   │   ├── utils.d.ts.map
+│       │   │   ├── utils.js
+│       │   │   ├── utils.js.map
+│       │   │   ├── visitor.d.ts
+│       │   │   ├── visitor.d.ts.map
+│       │   │   ├── visitor.generated.d.ts
+│       │   │   ├── visitor.generated.d.ts.map
+│       │   │   ├── visitor.generated.js
+│       │   │   ├── visitor.generated.js.map
+│       │   │   ├── visitor.js
+│       │   │   └── visitor.js.map
+│       │   ├── enums
+│       │   │   ├── characterCodes.d.ts
+│       │   │   ├── characterCodes.d.ts.map
+│       │   │   ├── characterCodes.enum.d.ts
+│       │   │   ├── characterCodes.enum.d.ts.map
+│       │   │   ├── characterCodes.enum.js
+│       │   │   ├── characterCodes.enum.js.map
+│       │   │   ├── characterCodes.js
+│       │   │   ├── characterCodes.js.map
+│       │   │   ├── commentDirectiveType.d.ts
+│       │   │   ├── commentDirectiveType.d.ts.map
+│       │   │   ├── commentDirectiveType.enum.d.ts
+│       │   │   ├── commentDirectiveType.enum.d.ts.map
+│       │   │   ├── commentDirectiveType.enum.js
+│       │   │   ├── commentDirectiveType.enum.js.map
+│       │   │   ├── commentDirectiveType.js
+│       │   │   ├── commentDirectiveType.js.map
+│       │   │   ├── completionItemKind.d.ts
+│       │   │   ├── completionItemKind.d.ts.map
+│       │   │   ├── completionItemKind.enum.d.ts
+│       │   │   ├── completionItemKind.enum.d.ts.map
+│       │   │   ├── completionItemKind.enum.js
+│       │   │   ├── completionItemKind.enum.js.map
+│       │   │   ├── completionItemKind.js
+│       │   │   ├── completionItemKind.js.map
+│       │   │   ├── diagnosticCategory.d.ts
+│       │   │   ├── diagnosticCategory.d.ts.map
+│       │   │   ├── diagnosticCategory.enum.d.ts
+│       │   │   ├── diagnosticCategory.enum.d.ts.map
+│       │   │   ├── diagnosticCategory.enum.js
+│       │   │   ├── diagnosticCategory.enum.js.map
+│       │   │   ├── diagnosticCategory.js
+│       │   │   ├── diagnosticCategory.js.map
+│       │   │   ├── elementFlags.d.ts
+│       │   │   ├── elementFlags.d.ts.map
+│       │   │   ├── elementFlags.enum.d.ts
+│       │   │   ├── elementFlags.enum.d.ts.map
+│       │   │   ├── elementFlags.enum.js
+│       │   │   ├── elementFlags.enum.js.map
+│       │   │   ├── elementFlags.js
+│       │   │   ├── elementFlags.js.map
+│       │   │   ├── internalSymbolName.d.ts
+│       │   │   ├── internalSymbolName.d.ts.map
+│       │   │   ├── internalSymbolName.enum.d.ts
+│       │   │   ├── internalSymbolName.enum.d.ts.map
+│       │   │   ├── internalSymbolName.enum.js
+│       │   │   ├── internalSymbolName.enum.js.map
+│       │   │   ├── internalSymbolName.js
+│       │   │   ├── internalSymbolName.js.map
+│       │   │   ├── jsxEmit.d.ts
+│       │   │   ├── jsxEmit.d.ts.map
+│       │   │   ├── jsxEmit.enum.d.ts
+│       │   │   ├── jsxEmit.enum.d.ts.map
+│       │   │   ├── jsxEmit.enum.js
+│       │   │   ├── jsxEmit.enum.js.map
+│       │   │   ├── jsxEmit.js
+│       │   │   ├── jsxEmit.js.map
+│       │   │   ├── languageVariant.d.ts
+│       │   │   ├── languageVariant.d.ts.map
+│       │   │   ├── languageVariant.enum.d.ts
+│       │   │   ├── languageVariant.enum.d.ts.map
+│       │   │   ├── languageVariant.enum.js
+│       │   │   ├── languageVariant.enum.js.map
+│       │   │   ├── languageVariant.js
+│       │   │   ├── languageVariant.js.map
+│       │   │   ├── modifierFlags.d.ts
+│       │   │   ├── modifierFlags.d.ts.map
+│       │   │   ├── modifierFlags.enum.d.ts
+│       │   │   ├── modifierFlags.enum.d.ts.map
+│       │   │   ├── modifierFlags.enum.js
+│       │   │   ├── modifierFlags.enum.js.map
+│       │   │   ├── modifierFlags.js
+│       │   │   ├── modifierFlags.js.map
+│       │   │   ├── moduleDetectionKind.d.ts
+│       │   │   ├── moduleDetectionKind.d.ts.map
+│       │   │   ├── moduleDetectionKind.enum.d.ts
+│       │   │   ├── moduleDetectionKind.enum.d.ts.map
+│       │   │   ├── moduleDetectionKind.enum.js
+│       │   │   ├── moduleDetectionKind.enum.js.map
+│       │   │   ├── moduleDetectionKind.js
+│       │   │   ├── moduleDetectionKind.js.map
+│       │   │   ├── moduleKind.d.ts
+│       │   │   ├── moduleKind.d.ts.map
+│       │   │   ├── moduleKind.enum.d.ts
+│       │   │   ├── moduleKind.enum.d.ts.map
+│       │   │   ├── moduleKind.enum.js
+│       │   │   ├── moduleKind.enum.js.map
+│       │   │   ├── moduleKind.js
+│       │   │   ├── moduleKind.js.map
+│       │   │   ├── moduleResolutionKind.d.ts
+│       │   │   ├── moduleResolutionKind.d.ts.map
+│       │   │   ├── moduleResolutionKind.enum.d.ts
+│       │   │   ├── moduleResolutionKind.enum.d.ts.map
+│       │   │   ├── moduleResolutionKind.enum.js
+│       │   │   ├── moduleResolutionKind.enum.js.map
+│       │   │   ├── moduleResolutionKind.js
+│       │   │   ├── moduleResolutionKind.js.map
+│       │   │   ├── newLineKind.d.ts
+│       │   │   ├── newLineKind.d.ts.map
+│       │   │   ├── newLineKind.enum.d.ts
+│       │   │   ├── newLineKind.enum.d.ts.map
+│       │   │   ├── newLineKind.enum.js
+│       │   │   ├── newLineKind.enum.js.map
+│       │   │   ├── newLineKind.js
+│       │   │   ├── newLineKind.js.map
+│       │   │   ├── nodeBuilderFlags.d.ts
+│       │   │   ├── nodeBuilderFlags.d.ts.map
+│       │   │   ├── nodeBuilderFlags.enum.d.ts
+│       │   │   ├── nodeBuilderFlags.enum.d.ts.map
+│       │   │   ├── nodeBuilderFlags.enum.js
+│       │   │   ├── nodeBuilderFlags.enum.js.map
+│       │   │   ├── nodeBuilderFlags.js
+│       │   │   ├── nodeBuilderFlags.js.map
+│       │   │   ├── nodeFlags.d.ts
+│       │   │   ├── nodeFlags.d.ts.map
+│       │   │   ├── nodeFlags.enum.d.ts
+│       │   │   ├── nodeFlags.enum.d.ts.map
+│       │   │   ├── nodeFlags.enum.js
+│       │   │   ├── nodeFlags.enum.js.map
+│       │   │   ├── nodeFlags.js
+│       │   │   ├── nodeFlags.js.map
+│       │   │   ├── objectFlags.d.ts
+│       │   │   ├── objectFlags.d.ts.map
+│       │   │   ├── objectFlags.enum.d.ts
+│       │   │   ├── objectFlags.enum.d.ts.map
+│       │   │   ├── objectFlags.enum.js
+│       │   │   ├── objectFlags.enum.js.map
+│       │   │   ├── objectFlags.js
+│       │   │   ├── objectFlags.js.map
+│       │   │   ├── outerExpressionKinds.d.ts
+│       │   │   ├── outerExpressionKinds.d.ts.map
+│       │   │   ├── outerExpressionKinds.enum.d.ts
+│       │   │   ├── outerExpressionKinds.enum.d.ts.map
+│       │   │   ├── outerExpressionKinds.enum.js
+│       │   │   ├── outerExpressionKinds.enum.js.map
+│       │   │   ├── outerExpressionKinds.js
+│       │   │   ├── outerExpressionKinds.js.map
+│       │   │   ├── regularExpressionFlags.d.ts
+│       │   │   ├── regularExpressionFlags.d.ts.map
+│       │   │   ├── regularExpressionFlags.enum.d.ts
+│       │   │   ├── regularExpressionFlags.enum.d.ts.map
+│       │   │   ├── regularExpressionFlags.enum.js
+│       │   │   ├── regularExpressionFlags.enum.js.map
+│       │   │   ├── regularExpressionFlags.js
+│       │   │   ├── regularExpressionFlags.js.map
+│       │   │   ├── scriptKind.d.ts
+│       │   │   ├── scriptKind.d.ts.map
+│       │   │   ├── scriptKind.enum.d.ts
+│       │   │   ├── scriptKind.enum.d.ts.map
+│       │   │   ├── scriptKind.enum.js
+│       │   │   ├── scriptKind.enum.js.map
+│       │   │   ├── scriptKind.js
+│       │   │   ├── scriptKind.js.map
+│       │   │   ├── scriptTarget.d.ts
+│       │   │   ├── scriptTarget.d.ts.map
+│       │   │   ├── scriptTarget.enum.d.ts
+│       │   │   ├── scriptTarget.enum.d.ts.map
+│       │   │   ├── scriptTarget.enum.js
+│       │   │   ├── scriptTarget.enum.js.map
+│       │   │   ├── scriptTarget.js
+│       │   │   ├── scriptTarget.js.map
+│       │   │   ├── signatureFlags.d.ts
+│       │   │   ├── signatureFlags.d.ts.map
+│       │   │   ├── signatureFlags.enum.d.ts
+│       │   │   ├── signatureFlags.enum.d.ts.map
+│       │   │   ├── signatureFlags.enum.js
+│       │   │   ├── signatureFlags.enum.js.map
+│       │   │   ├── signatureFlags.js
+│       │   │   ├── signatureFlags.js.map
+│       │   │   ├── signatureKind.d.ts
+│       │   │   ├── signatureKind.d.ts.map
+│       │   │   ├── signatureKind.enum.d.ts
+│       │   │   ├── signatureKind.enum.d.ts.map
+│       │   │   ├── signatureKind.enum.js
+│       │   │   ├── signatureKind.enum.js.map
+│       │   │   ├── signatureKind.js
+│       │   │   ├── signatureKind.js.map
+│       │   │   ├── symbolFlags.d.ts
+│       │   │   ├── symbolFlags.d.ts.map
+│       │   │   ├── symbolFlags.enum.d.ts
+│       │   │   ├── symbolFlags.enum.d.ts.map
+│       │   │   ├── symbolFlags.enum.js
+│       │   │   ├── symbolFlags.enum.js.map
+│       │   │   ├── symbolFlags.js
+│       │   │   ├── symbolFlags.js.map
+│       │   │   ├── syntaxKind.d.ts
+│       │   │   ├── syntaxKind.d.ts.map
+│       │   │   ├── syntaxKind.enum.d.ts
+│       │   │   ├── syntaxKind.enum.d.ts.map
+│       │   │   ├── syntaxKind.enum.js
+│       │   │   ├── syntaxKind.enum.js.map
+│       │   │   ├── syntaxKind.js
+│       │   │   ├── syntaxKind.js.map
+│       │   │   ├── tokenFlags.d.ts
+│       │   │   ├── tokenFlags.d.ts.map
+│       │   │   ├── tokenFlags.enum.d.ts
+│       │   │   ├── tokenFlags.enum.d.ts.map
+│       │   │   ├── tokenFlags.enum.js
+│       │   │   ├── tokenFlags.enum.js.map
+│       │   │   ├── tokenFlags.js
+│       │   │   ├── tokenFlags.js.map
+│       │   │   ├── typeFlags.d.ts
+│       │   │   ├── typeFlags.d.ts.map
+│       │   │   ├── typeFlags.enum.d.ts
+│       │   │   ├── typeFlags.enum.d.ts.map
+│       │   │   ├── typeFlags.enum.js
+│       │   │   ├── typeFlags.enum.js.map
+│       │   │   ├── typeFlags.js
+│       │   │   ├── typeFlags.js.map
+│       │   │   ├── typePredicateKind.d.ts
+│       │   │   ├── typePredicateKind.d.ts.map
+│       │   │   ├── typePredicateKind.enum.d.ts
+│       │   │   ├── typePredicateKind.enum.d.ts.map
+│       │   │   ├── typePredicateKind.enum.js
+│       │   │   ├── typePredicateKind.enum.js.map
+│       │   │   ├── typePredicateKind.js
+│       │   │   └── typePredicateKind.js.map
+│       │   └── internal
+│       │       ├── utils.d.ts
+│       │       ├── utils.d.ts.map
+│       │       ├── utils.js
+│       │       └── utils.js.map
+│       ├── lib
+│       │   ├── getExePath.d.ts
+│       │   ├── getExePath.js
+│       │   ├── tsc.js
+│       │   ├── version.cjs
+│       │   └── version.d.cts
+│       ├── package.json
+│       └── vendor
+│           └── vscode-jsonrpc
+│               ├── License.txt
+│               ├── README.md
+│               ├── lib
+│               │   ├── browser
+│               │   │   ├── main.d.ts
+│               │   │   ├── main.js
+│               │   │   ├── ril.d.ts
+│               │   │   └── ril.js
+│               │   ├── common
+│               │   │   ├── api.d.ts
+│               │   │   ├── api.js
+│               │   │   ├── cancellation.d.ts
+│               │   │   ├── cancellation.js
+│               │   │   ├── connection.d.ts
+│               │   │   ├── connection.js
+│               │   │   ├── disposable.d.ts
+│               │   │   ├── disposable.js
+│               │   │   ├── encoding.d.ts
+│               │   │   ├── encoding.js
+│               │   │   ├── events.d.ts
+│               │   │   ├── events.js
+│               │   │   ├── is.d.ts
+│               │   │   ├── is.js
+│               │   │   ├── linkedMap.d.ts
+│               │   │   ├── linkedMap.js
+│               │   │   ├── messageBuffer.d.ts
+│               │   │   ├── messageBuffer.js
+│               │   │   ├── messageReader.d.ts
+│               │   │   ├── messageReader.js
+│               │   │   ├── messageWriter.d.ts
+│               │   │   ├── messageWriter.js
+│               │   │   ├── messages.d.ts
+│               │   │   ├── messages.js
+│               │   │   ├── ral.d.ts
+│               │   │   ├── ral.js
+│               │   │   ├── semaphore.d.ts
+│               │   │   ├── semaphore.js
+│               │   │   ├── sharedArrayCancellation.d.ts
+│               │   │   └── sharedArrayCancellation.js
+│               │   └── node
+│               │       ├── main.d.ts
+│               │       ├── main.js
+│               │       ├── ril.d.ts
+│               │       └── ril.js
+│               ├── package.json
+│               └── typings
+│                   └── thenable.d.ts
+├── package.json
+├── src
+│   ├── constants.js
+│   ├── css
+│   │   ├── design-system.css
+│   │   └── desktop.css
+│   ├── desktop.js
+│   ├── fonts
+│   │   ├── Inter_18pt-Medium.ttf
+│   │   ├── Inter_18pt-Regular.ttf
+│   │   └── Inter_18pt-SemiBold.ttf
+│   ├── images
+│   │   └── assets
+│   │       └── icons
+│   │           ├── window-close.svg
+│   │           ├── window-maximize.svg
+│   │           └── window-minimize.svg
+│   ├── index.html
+│   ├── window-drag.js
+│   ├── window-factory.js
+│   └── window-manager.js
+├── tree.txt
+└── tsconfig.json
+
+30 directories, 550 files
