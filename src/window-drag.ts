@@ -1,7 +1,7 @@
 import { DESKTOP } from "./constants.js";
 
 let estado_move = false;
-let janela_atual = null;
+let janela_atual: HTMLElement | null = null;
 let x_janela = 0;
 let y_janela = 0;
 let x_mouse = 0;
@@ -15,13 +15,18 @@ export function criar_eventos_movimentacao() {
     DESKTOP.onpointerup = upHandler;
 }
 
-function downHandler(event) {
+function downHandler(event: PointerEvent) {
+    if (!(event.target instanceof HTMLElement)) {
+        return;
+    }
+
     capturar_janela_atual(event);
 
-    if (
-        janela_atual !== null &&
-        janela_atual.classList.contains("janela-maximizada")
-    ) {
+    if (janela_atual === null) {
+        return;
+    }
+
+    if (janela_atual.classList.contains("janela-maximizada")) {
         return;
     }
 
@@ -41,10 +46,16 @@ function downHandler(event) {
         y_mouse = Math.trunc(event.clientY);
         x_max = Math.trunc(desktop_coord.width - janela_coord.width);
         y_max = Math.trunc(desktop_coord.height - janela_coord.height);
+    } else {
+        return;
     }
 }
 
-function moveHandler(event) {
+function moveHandler(event: PointerEvent) {
+    if (janela_atual === null) {
+        return;
+    }
+
     if (estado_move === true) {
         let x_mouse_deslocamento = Math.trunc(event.clientX) - x_mouse;
         let y_mouse_deslocamento = Math.trunc(event.clientY) - y_mouse;
@@ -63,15 +74,19 @@ function moveHandler(event) {
     }
 }
 
-function upHandler(event) {
+function upHandler(event: PointerEvent) {
     if (estado_move === true) {
         DESKTOP.releasePointerCapture(event.pointerId);
         estado_move = false;
     }
 }
 
-function capturar_janela_atual(event) {
-    let elemento = event.target.closest(".janela");
+function capturar_janela_atual(event: PointerEvent) {
+    if (!(event.target instanceof HTMLElement)) {
+        return;
+    }
+
+    let elemento: HTMLElement | null = event.target.closest(".janela");
 
     if (elemento !== null) {
         janela_atual = elemento;

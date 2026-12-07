@@ -1,23 +1,29 @@
 import { DESKTOP } from "./constants.js";
 
-let contador_z_index = 1;
-let janela_ativa = null;
+let contador_z_index: number = 1;
+let janela_ativa: HTMLElement | null = null;
 
-export function registrar_janela(janela) {
-    janela.style.zIndex = contador_z_index++;
+export function registrar_janela(janela: HTMLElement): HTMLElement {
+    janela.style.zIndex = "" + contador_z_index++;
 
     janela.addEventListener("mousedown", () => {
-        janela.style.zIndex = contador_z_index++;
+        janela.style.zIndex = " " + contador_z_index++;
         ativar_janela(janela);
     });
 
     let btn_close = janela.querySelector(".btn-close");
+    if (btn_close === null) {
+        throw new Error("Action close do not exist.");
+    }
     btn_close.addEventListener("click", () => {
         fechar_janela(janela);
         ativar_proxima_janela();
     });
 
     let btn_maximize = janela.querySelector(".btn-maximize");
+    if (btn_maximize === null) {
+        throw new Error("Action maximize do not exist.");
+    }
     btn_maximize.addEventListener("click", () => {
         alternar_maximizacao(janela);
     });
@@ -26,11 +32,11 @@ export function registrar_janela(janela) {
     return janela;
 }
 
-function fechar_janela(janela) {
+function fechar_janela(janela: HTMLElement) {
     janela.remove();
 }
 
-function alternar_maximizacao(janela) {
+function alternar_maximizacao(janela: HTMLElement) {
     if (janela.classList.contains("janela-maximizada")) {
         janela.classList.remove("janela-maximizada");
         janela.style.removeProperty("top");
@@ -71,7 +77,7 @@ function alternar_maximizacao(janela) {
     janela.classList.add("janela-maximizada");
 }
 
-function ativar_janela(janela) {
+function ativar_janela(janela: HTMLElement) {
     if (janela_ativa !== null) {
         janela_ativa.classList.remove("janela-ativa");
     }
@@ -80,10 +86,11 @@ function ativar_janela(janela) {
 }
 
 function ativar_proxima_janela() {
-    let janelas = [...document.querySelectorAll(".janela")];
+    let janelas = [...document.querySelectorAll<HTMLElement>(".janela")];
+
     let maior_z_index = janelas.reduce((anterior, atual) => {
-        let zAtual = parseInt(atual.style.zIndex) || 0;
-        return zAtual > anterior ? zAtual : anterior;
+        let z_atual = parseInt(atual.style.zIndex) || 0;
+        return z_atual > anterior ? z_atual : anterior;
     }, 0);
 
     let janela_maior_z_index = janelas.find(

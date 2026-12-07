@@ -1,55 +1,55 @@
 export function criar_janela() {
     let janela = criar_elemento({
-        elemento: "div",
+        tag: "div",
         classes: ["janela"],
     });
 
     let janela_header = criar_elemento({
-        elemento: "div",
+        tag: "div",
         classes: ["janela-header"],
     });
     let janela_header_titulo = criar_elemento({
-        elemento: "span",
+        tag: "span",
         classes: ["janela-header-title"],
         conteudo: "Janela",
     });
     let janela_header_icones = criar_elemento({
-        elemento: "span",
+        tag: "span",
         classes: ["janela-header-icones"],
     });
 
     let icone_minimizar = criar_elemento({
-        elemento: "img",
-        src: "../images/assets/icons/window-minimize.svg",
+        tag: "img",
+        src: "./images/assets/icons/window-minimize.svg",
         classes: ["icon"],
     });
 
     let icone_maximizar = criar_elemento({
-        elemento: "img",
-        src: "../images/assets/icons/window-maximize.svg",
+        tag: "img",
+        src: "./images/assets/icons/window-maximize.svg",
         classes: ["icon"],
     });
 
     let icone_fechar = criar_elemento({
-        elemento: "img",
-        src: "../images/assets/icons/window-close.svg",
+        tag: "img",
+        src: "./images/assets/icons/window-close.svg",
         classes: ["icon", "icon-close"],
     });
 
     let btn_minimizar = criar_elemento({
-        elemento: "button",
+        tag: "button",
         classes: ["btn", "btn-icon", "btn-minimize"],
         aria_label: "Minimizar Janela",
     });
 
     let btn_maximizar = criar_elemento({
-        elemento: "button",
+        tag: "button",
         classes: ["btn", "btn-icon", "btn-maximize"],
         aria_label: "Maximizar Janela",
     });
 
     let btn_fechar = criar_elemento({
-        elemento: "button",
+        tag: "button",
         classes: ["btn", "btn-icon", "btn-close"],
         aria_label: "Fechar Janela",
     });
@@ -59,12 +59,12 @@ export function criar_janela() {
     btn_fechar.appendChild(icone_fechar);
 
     let janela_content = criar_elemento({
-        elemento: "div",
+        tag: "div",
         classes: ["janela-content"],
     });
 
     let content_titulo = criar_elemento({
-        elemento: "span",
+        tag: "span",
         classes: ["janela-content-title"],
         conteudo: "Conteúdo da Rotina",
     });
@@ -85,51 +85,31 @@ export function criar_janela() {
 }
 
 type Elemento = {
-    tag: string;
+    tag: keyof HTMLElementTagNameMap;
     classes?: string[];
     conteudo?: string;
     src?: string;
     aria_label?: string;
 };
 
-class Elemento {
-    tag: HTMLElement | HTMLImageElement;
-    name: string;
-    classes?: string[];
+function criar_elemento(elemento: Elemento) {
+    let el = document.createElement(elemento.tag);
 
-    constructor(name: string) {
-        this.name = name ;
-        this.classes = [];
+    if (elemento.classes !== undefined) {
+        el.classList.add(...elemento.classes);
     }
-    define_classes(classes: string[]) {
-        this.classes = [...classes];
-        return this;
+
+    if (elemento.conteudo !== undefined) {
+        el.textContent = elemento.conteudo;
     }
-    build() {
-        if (this.name === "img") {
-            this.tag: HTMLImageElement = document.createElement("img");
-      }
+
+    if (elemento.src !== undefined) {
+        el.setAttribute("src", elemento.src);
     }
+
+    if (elemento.aria_label !== undefined) {
+        el.setAttribute("aria-label", elemento.aria_label);
+    }
+
+    return el;
 }
-
-// function criar_elemento(elemento: Elemento) {
-//     let el = document.createElement(elemento.tag);
-//
-//     if (elemento.classes !== undefined) {
-//         el.classList.add(...elemento.classes);
-//     }
-//
-//     if (elemento.conteudo !== undefined) {
-//         el.textContent = elemento.conteudo;
-//     }
-//
-//     if (elemento.src !== undefined) {
-//         el.src = elemento.src;
-//     }
-//
-//     if (el.aria_label !== undefined) {
-//         el.setAttribute("aria-label", el.aria_label);
-//     }
-//
-//     return el;
-// }
